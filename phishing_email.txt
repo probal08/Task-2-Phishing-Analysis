@@ -1,0 +1,19 @@
+Subject: Urgent: Your Bank of India account will be suspended!
+
+Dear Customer,
+
+We have detected unusual activity on your Bank of India account.
+For your security, your account will be TEMPORARILY SUSPENDED within 24 hours unless you verify your details.
+
+Please click the secure link below to continue using your account:
+
+https://boi-security-verify.com/login
+
+Failure to verify your account will result in permanent closure and loss of access to your funds.
+
+To avoid interruption, open the link above and login with your Online Banking ID and Password.
+
+Thank you,
+Bank of India Security Team
+
+Note: This is an automated message. Please do not reply.

@@ -1,0 +1,13 @@
+Return-Path: <security@boi-security-verify.com>
+Received: from unknown (HELO mail.random-server.net) (203.0.113.45)
+    by mail.receiver.com with ESMTPSA id abc123xyz
+    for <victim@example.com>; Thu, 13 Nov 2025 10:15:32 +0530
+From: "Bank of India Support" <noreply@boi-security.com>
+Reply-To: "Bank of India Support" <support.boi@gmail.com>
+To: victim@example.com
+Subject: Urgent: Your Bank of India account will be suspended!
+Date: Thu, 13 Nov 2025 10:15:28 +0530
+Message-ID: <20251113101528.ABCDEF@mail.random-server.net>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Received-SPF: Fail (receiver.com: domain of boi-security-verify.com does not designate 203.0.113.45 as permitted sender)
